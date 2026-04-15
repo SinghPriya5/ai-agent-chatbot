@@ -1,0 +1,10 @@
+streamlit
+requests
+# Optional integrations (install if you want real bookings)
+amadeus
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
+python-dateutil
+python-dotenv
